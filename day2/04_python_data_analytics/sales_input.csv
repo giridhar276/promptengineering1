@@ -1,0 +1,9 @@
+order_id,order_date,region,amount,status
+1,2026-01-05,North,120,completed
+2,2026-01-06,South,80,completed
+2,2026-01-06,South,80,completed
+3,2026-01-07,North,,completed
+4,2026-02-01,South,200,pending
+5,2026-02-02,North,150,completed
+6,bad,West,90,completed
+7,2026-02-03,South,-10,completed

@@ -1,0 +1,7 @@
+region,amount,status
+North,200,complete
+North,300,pending
+South,.,complete
+South,150,complete
+North,100,complete
+West,50,complete
