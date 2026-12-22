@@ -1,0 +1,62 @@
+PROMPT 1
+
+
+Create the project
+- Create a Python 3.11 project named kyc_onboarding for a local application called KYC onboarding.
+- Help an onboarding reviewer spot missing or expired documents and track corrections using synthetic metadata only.
+- Use Streamlit for the interface, SQLite for storage and pytest for testing. Use synthetic records only.
+
+Set up the folders
+- Start with the full folder tree. Create frontend/app.py as the entry point.
+- Put business logic in src/validation.py and database access in src/repository.py.
+- Add config/, database/, data/sample/, scripts/, docs/ and output/.
+- Create tests/unit/, tests/integration/ and tests/fixtures/ separately.
+- Add empty __init__.py files to Python packages and .gitkeep files to empty folders.
+
+Design the architecture
+- Draw a Mermaid component diagram showing how the UI calls the service and how the service uses the repository.
+- Design SQLite tables for applications, document metadata and status history. Show keys and relationships in a Mermaid ER diagram.
+- Trace one user action in a sequence diagram. Include the validation failure path.
+- Show the proposed files and diagrams now. Keep them for the next step. Wait for my implementation request.
+
+PROMPT 2
+
+
+Implement the workflow
+- Use the project structure and architecture from your previous response. Write complete source code with all imports.
+- Let applicants enter a reference, document type, issue date and expiry date for identity and address proof.
+- Flag missing proof or an expiry before today. Allow corrections and resubmission while preserving previous status entries.
+- Route valid applications to pending review. Enforce reviewer-only approval in the backend. Do not claim authenticity.
+
+Connect the interface and database
+- Keep business logic in src/validation.py. Call it from the Streamlit interface and return useful validation messages.
+- Create database/schema.sql. Use parameterized queries and roll back incomplete writes.
+- Add scripts/seed.py to load the sample safely without duplicating existing records.
+- Seed a case with valid address proof and identity proof that expired yesterday. Provide a valid replacement record.
+
+Prepare the application to run
+- Pin compatible dependencies in requirements.txt. Provide .gitignore and a configuration file with local defaults.
+- Log failures without exposing sensitive values. Keep private settings out of source code.
+- Provide the exact command to start the interface. Include a short example of the expected screen output.
+- Keep the implementation for the final step. Do not leave unfinished methods or placeholder code.
+
+PROMPT 3
+
+
+Write executable tests
+- Create tests/unit/test_validation.py for the business logic.
+- Test missing proof, expiry today and an applicant attempting to approve their own submission.
+- Add tests/integration/test_workflow.py using a temporary SQLite database.
+- Resubmit after correction. Check that the pending case still shows the earlier failure with its timestamp.
+- Store sample inputs in tests/fixtures/ and shared setup in tests/conftest.py.
+
+Write three Markdown guides
+- README.md — Give Windows and Linux commands to set up, seed, test and launch the project.
+- docs/ARCHITECTURE.md — Include the three diagrams and link each component to its source file.
+- tests/README.md — Map each example to a test file and expected result. Explain how to add a test.
+
+Package the complete project
+- Return one self-contained create_project.py using only the Python standard library. Embed all code from the earlier steps.
+- Write every file, including the guides, tests, configuration and empty files. Refuse to overwrite existing work.
+- Verify the file list, check Python syntax and create a ZIP. Print the next commands without installing anything.
+- If space runs out, stop between entries and name the next file. Report which tests actually ran.
