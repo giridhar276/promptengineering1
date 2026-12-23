@@ -1,0 +1,12 @@
+2. Catch suspicious transactions
+
+Act as a fraud investigation analyst. Use the Transactions worksheet to identify unusual card transactions and create a useful review report in Excel. A high risk score is a signal for review, not proof of fraud.
+
+1. Create a Review Threshold input cell, initially set to 75, with a data validation dropdown containing 60, 75 and 90.
+2. Add a Review Flag column using an IF formula. Mark transactions whose Risk_Score is at or above the selected threshold as "Review" and the others as "Not flagged". Use an absolute reference to the threshold cell.
+3. Use conditional formatting to highlight flagged transactions. Filter and sort by risk score and transaction amount to identify ten transactions for a closer look. Do not use Review_Status to decide which new transactions to flag.
+4. Use COUNTIFS to count flagged transactions by channel. Use SUMIFS to calculate confirmed fraud losses by channel. Keep Pending review outcomes separate from confirmed results.
+5. Build a PivotTable and column chart showing the number of flagged transactions by channel. Change the threshold from 75 to 90 and explain how the review workload changes.
+6. Summarize the patterns you discovered and what extra information an investigator would need before confirming fraud.
+
+For every task, keep the original data unchanged and place new calculations or reports on a separate worksheet or working copy. Use Excel formulas rather than hard-coded calculated answers. Show one example of each formula, explain what it does and how to fill it down for the remaining rows. If you cannot edit the workbook or create a feature in the current Copilot mode, give me the exact formulas, PivotTable field layout and step-by-step instructions to complete it in Excel. Ask me before changing any important assumption.

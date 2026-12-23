@@ -1,0 +1,12 @@
+3. The unhappy customer challenge
+
+Act as a customer experience manager. Customers are complaining that credit card disputes take too long to resolve. Analyze the Dispute_Cases worksheet to find where delays occur and help prioritize outstanding cases.
+
+1. Place November 30, 2026 in a separate As-of Date cell. Add a Days Open column using date subtraction and IF: use Close_Date for completed cases and the As-of Date for open or in-review cases.
+2. Use IF or IFS to create an SLA Status column. Mark a resolved case "Met SLA" or "Missed SLA" by comparing its resolution time with SLA_Days. For open cases, show "Overdue", "Due in 3 days" or "On track". Keep withdrawn cases separate.
+3. Create an Aging Bucket column with 0–7, 8–15, 16–30 and over 30 days. Use conditional formatting to highlight overdue cases and those due soon.
+4. Use COUNTIFS and SUMIFS to report the number and total disputed amount of overdue open cases for each team. Use AVERAGEIFS to compare average resolution days for resolved cases only.
+5. Create a PivotTable and bar chart showing open cases by team and aging bucket. Add filters or slicers for dispute reason and team, if available.
+6. Create a prioritized list of open or in-review cases, sorted by days overdue and disputed amount. Suggest three ways to improve the customer experience without blaming a team solely for having more complex cases.
+
+For every task, keep the original data unchanged and place new calculations or reports on a separate worksheet or working copy. Use Excel formulas rather than hard-coded calculated answers. Show one example of each formula, explain what it does and how to fill it down for the remaining rows. If you cannot edit the workbook or create a feature in the current Copilot mode, give me the exact formulas, PivotTable field layout and step-by-step instructions to complete it in Excel. Ask me before changing any important assumption.

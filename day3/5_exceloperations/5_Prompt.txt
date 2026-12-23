@@ -1,0 +1,12 @@
+5. Think like a CFO
+
+Act as a finance manager preparing a leadership update. Use the Monthly_PnL worksheet to discover which card products and channels performed better or worse than plan.
+
+1. Add Total Revenue, Total Costs and Net Contribution columns using SUM and subtraction. Revenue includes interest, interchange and fee income. Costs include funding, rewards, credit losses and servicing costs.
+2. Add a Contribution Margin column by dividing net contribution by total revenue. Use IFERROR to label an undefined margin, and format valid values as percentages.
+3. Create an Actual versus Plan summary by month and product using SUMIFS. Calculate the dollar difference (Actual minus Plan) and percentage variance, leaving the percentage undefined when plan is zero.
+4. Apply conditional formatting to highlight unfavorable contribution differences. Use sorting and filtering to find the three product-channel combinations with the largest shortfalls.
+5. Build a PivotTable with product and channel as rows and version as columns. Add a clustered column chart for actual versus planned contribution and a line chart for the monthly trend. Refresh the PivotTable after changing the source data.
+6. Write five leadership talking points supported by numbers. Explain the largest shortfall using the revenue and cost categories. Calculate overall margin from combined revenue and contribution, not an average of row-level percentages.
+
+For every task, keep the original data unchanged and place new calculations or reports on a separate worksheet or working copy. Use Excel formulas rather than hard-coded calculated answers. Show one example of each formula, explain what it does and how to fill it down for the remaining rows. If you cannot edit the workbook or create a feature in the current Copilot mode, give me the exact formulas, PivotTable field layout and step-by-step instructions to complete it in Excel. Ask me before changing any important assumption.

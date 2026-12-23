@@ -1,0 +1,12 @@
+6. Predict the unexpected
+
+Act as a business strategist. Use the Portfolio and Scenarios worksheets to explore how simulated economic changes might affect the business. Build an Excel what-if model that is easy for someone else to use.
+
+1. Create a Scenario input cell with a data validation dropdown for Base, Adverse and Severe. Use XLOOKUP to retrieve the selected scenario's assumptions from the Scenarios table.
+2. Add calculated columns for adjusted exposure, probability of default (PD) and loss given default (LGD). Multiply receivables by Exposure_Multiplier, multiply Base_PD by PD_Multiplier, and add LGD_Additive_Points to Base_LGD. Use MIN and MAX to keep PD and LGD between 0% and 100%.
+3. Calculate simplified expected loss by multiplying adjusted exposure, adjusted PD and adjusted LGD. Also calculate adjusted interest yield and funding rate by adding the relevant scenario points, then estimate annual contribution before other operating costs as adjusted exposure times the difference in rates minus expected loss.
+4. Use SUMIFS to summarize expected loss by product and risk band. Apply conditional formatting to highlight the largest loss amounts and build a bar chart showing loss by risk band.
+5. Switch between all three scenarios and record or calculate the results in a comparison table. Show what changes in total expected loss and contribution as the conditions become more severe.
+6. Explain three findings in simple language and identify the segments that drive the biggest increase in losses. This is a fictional training model, not a real credit-risk or accounting decision tool.
+
+For every task, keep the original data unchanged and place new calculations or reports on a separate worksheet or working copy. Use Excel formulas rather than hard-coded calculated answers. Show one example of each formula, explain what it does and how to fill it down for the remaining rows. If you cannot edit the workbook or create a feature in the current Copilot mode, give me the exact formulas, PivotTable field layout and step-by-step instructions to complete it in Excel. Ask me before changing any important assumption.

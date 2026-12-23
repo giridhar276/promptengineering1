@@ -1,0 +1,57 @@
+EMAIL 1
+Subject: Urgent: Pending operational report approval
+
+Hi,
+
+Please review and approve the weekly operational performance report by 3 PM today. Management requires the approved report before the end of the day.
+
+Thanks,
+Operations Team
+
+------------------------------------------------------------
+
+EMAIL 2
+Subject: Compliance audit documentation required
+
+Hi,
+
+Please submit the pending audit documentation by tomorrow at 11 AM. These documents are required to complete our upcoming compliance review.
+
+Regards,
+Compliance Team
+
+------------------------------------------------------------
+
+EMAIL 3
+Subject: Weekly project status update required
+
+Hi,
+
+Please update the project tracker with completed activities, pending tasks and current blockers by Friday.
+
+Thanks,
+Project Management Team
+
+------------------------------------------------------------
+
+EMAIL 4
+Subject: Follow-up on access request
+
+Hi,
+
+We are awaiting your confirmation regarding the access request raised for the new reporting dashboard. Please confirm whether we can proceed.
+
+Regards,
+IT Support Team
+
+------------------------------------------------------------
+
+EMAIL 5
+Subject: Employee wellness webinar announcement
+
+Hi,
+
+An employee wellness webinar will be conducted next Wednesday. Participation is optional, and no immediate action is required.
+
+Regards,
+HR Team

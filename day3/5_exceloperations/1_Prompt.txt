@@ -1,0 +1,12 @@
+1. Become a financial detective
+
+Act as a financial analyst. The credit card team wants to know which customer groups are showing unusual payment behaviour. Use the Account_Snapshots worksheet and help me investigate the data in Excel.
+
+1. Check the table for blank values and use COUNTIFS to identify duplicate combinations of Account_ID and Snapshot_Date. Highlight issues and explain why they matter. Do not delete valid monthly records.
+2. Add a Credit Utilization column using Statement_Balance_USD divided by Credit_Limit_USD. Format it as a percentage. Use IF or IFERROR to display "Check input" for missing or zero limits.
+3. Use IF or IFS to create a Payment Status column: Current (0 days past due), Late (1–29 days), Overdue (30 or more days), or Unknown when days past due is blank.
+4. Use conditional formatting to highlight overdue accounts and utilization above 80%. Use filters to find accounts that need attention.
+5. Create a PivotTable showing monthly total statement balance and count of overdue accounts by product. Add a line chart to compare outstanding balances over time.
+6. Find three interesting changes or patterns in the data and explain them in simple business language, supported by numbers. Do not assume that repeated monthly snapshots represent different customers.
+
+For every task, keep the original data unchanged and place new calculations or reports on a separate worksheet or working copy. Use Excel formulas rather than hard-coded calculated answers. Show one example of each formula, explain what it does and how to fill it down for the remaining rows. If you cannot edit the workbook or create a feature in the current Copilot mode, give me the exact formulas, PivotTable field layout and step-by-step instructions to complete it in Excel. Ask me before changing any important assumption.

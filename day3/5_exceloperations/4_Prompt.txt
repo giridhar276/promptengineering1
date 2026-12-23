@@ -1,0 +1,12 @@
+4. The missing money mystery
+
+Act as a finance analyst. The Processor and Ledger worksheets report card payment settlements, but their totals do not match. Help me find and explain the differences using Excel.
+
+1. Use COUNTIF to check for repeated Settlement_ID values in each worksheet. Highlight duplicates with conditional formatting and flag them for investigation rather than deleting them.
+2. Create a reconciliation worksheet with every distinct Settlement_ID appearing in either source. Use XLOOKUP with an exact match to bring across the settlement and posting details for IDs with exactly one record on each side. Clearly label IDs missing from either worksheet.
+3. For unique matches, calculate Net_Settlement_USD minus Net_Posted_USD and the difference between the posted date and settlement date. Use IF, ABS and ROUND to identify amounts that differ by more than $0.01 or posting delays longer than two days. Keep missing and duplicate IDs in separate categories.
+4. Use SUMIF or SUMIFS to combine all source amounts for each Settlement_ID, including duplicates, for a separate control total. Reconcile the total Processor and Ledger amounts without double-counting. Do not treat a duplicate settlement as a confirmed valid match.
+5. Use filters or FILTER to produce an exception report, and create a PivotTable or summary chart showing the number of IDs and financial difference by exception type.
+6. Give me the five issues that should be investigated first and explain how your lookup and control totals work in simple words. As an optional challenge, explain how to use Power Query to merge the two tables while keeping unmatched records.
+
+For every task, keep the original data unchanged and place new calculations or reports on a separate worksheet or working copy. Use Excel formulas rather than hard-coded calculated answers. Show one example of each formula, explain what it does and how to fill it down for the remaining rows. If you cannot edit the workbook or create a feature in the current Copilot mode, give me the exact formulas, PivotTable field layout and step-by-step instructions to complete it in Excel. Ask me before changing any important assumption.
