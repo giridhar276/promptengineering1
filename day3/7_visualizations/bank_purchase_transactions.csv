@@ -1,0 +1,201 @@
+transaction_id,transaction_datetime_ist,customer_id,city,merchant_category,payment_channel,amount_inr,status,purchase_mode,customer_segment
+TXN-0001,2026-09-01 15:11:00,CUST-017,Pune,Groceries,Debit card,420.80,Success,In-store,Retail
+TXN-0002,2026-09-02 20:39:00,CUST-033,Bengaluru,Shopping,UPI,2559.48,Success,In-store,Premier
+TXN-0003,2026-09-02 23:30:00,CUST-022,Hyderabad,Groceries,Debit card,1180.03,Success,In-store,Premier
+TXN-0004,2026-09-03 20:48:00,CUST-018,Mumbai,Shopping,UPI,7978.64,Success,Online,Premier
+TXN-0005,2026-09-04 12:12:00,CUST-020,Pune,Fuel,Debit card,1918.81,Success,In-store,Premier
+TXN-0006,2026-09-07 19:44:00,CUST-014,Pune,Shopping,UPI,2005.34,Success,Online,Premier
+TXN-0007,2026-09-07 20:15:00,CUST-031,Mumbai,Shopping,UPI,1016.45,Success,Online,Retail
+TXN-0008,2026-09-08 15:23:00,CUST-037,Hyderabad,Fuel,Debit card,731.51,Success,In-store,Premier
+TXN-0009,2026-09-08 16:28:00,CUST-029,Bengaluru,Groceries,Credit card,1794.37,Success,Online,Retail
+TXN-0010,2026-09-09 14:20:00,CUST-017,Bengaluru,Fuel,UPI,2626.23,Success,Online,Premier
+TXN-0011,2026-09-09 17:40:00,CUST-041,Bengaluru,Shopping,UPI,7383.01,Success,Online,Retail
+TXN-0012,2026-09-09 20:12:00,CUST-053,Delhi,Utilities,Debit card,2616.85,Success,In-store,Premier
+TXN-0013,2026-09-10 12:06:00,CUST-031,Mumbai,Dining,Net banking,1548.96,Success,Online,Retail
+TXN-0014,2026-09-10 18:45:00,CUST-007,Hyderabad,Groceries,Debit card,558.26,Success,In-store,Premier
+TXN-0015,2026-09-11 09:11:00,CUST-008,Pune,Utilities,Debit card,3083.82,Success,In-store,Premier
+TXN-0016,2026-09-11 22:00:00,CUST-038,Delhi,Travel,Debit card,2747.71,Success,In-store,Retail
+TXN-0017,2026-09-11 22:32:00,CUST-052,Pune,Groceries,Debit card,2647.33,Success,Online,Premier
+TXN-0018,2026-09-12 19:50:00,CUST-032,Mumbai,Utilities,Net banking,1158.13,Failed,Online,Premier
+TXN-0019,2026-09-12 20:30:00,CUST-049,Bengaluru,Groceries,Debit card,2010.56,Pending,Online,Premier
+TXN-0020,2026-09-12 20:38:00,CUST-034,Bengaluru,Shopping,UPI,2469.16,Success,Online,Retail
+TXN-0021,2026-09-13 17:35:00,CUST-049,Bengaluru,Groceries,Debit card,2979.93,Success,Online,Retail
+TXN-0022,2026-09-13 19:07:00,CUST-024,Pune,Groceries,UPI,2419.74,Success,In-store,Retail
+TXN-0023,2026-09-13 21:52:00,CUST-006,Hyderabad,Utilities,UPI,3581.39,Success,Online,Premier
+TXN-0024,2026-09-13 22:43:00,CUST-048,Bengaluru,Shopping,Debit card,1908.05,Failed,In-store,Retail
+TXN-0025,2026-09-14 14:28:00,CUST-004,Delhi,Travel,Debit card,1663.74,Success,Online,Premier
+TXN-0026,2026-09-14 15:34:00,CUST-035,Hyderabad,Groceries,UPI,249.95,Success,Online,Retail
+TXN-0027,2026-09-14 19:48:00,CUST-051,Bengaluru,Shopping,UPI,4129.57,Success,Online,Premier
+TXN-0028,2026-09-14 20:00:00,CUST-052,Bengaluru,Utilities,Credit card,2417.01,Success,Online,Retail
+TXN-0029,2026-09-14 22:37:00,CUST-009,Pune,Shopping,Net banking,4140.19,Success,Online,Premier
+TXN-0030,2026-09-15 11:21:00,CUST-018,Delhi,Dining,UPI,193.71,Success,Online,Premier
+TXN-0031,2026-09-15 20:13:00,CUST-042,Mumbai,Shopping,Debit card,2517.90,Success,In-store,Premier
+TXN-0032,2026-09-16 15:20:00,CUST-017,Hyderabad,Shopping,Debit card,1566.87,Success,In-store,Retail
+TXN-0033,2026-09-16 20:11:00,CUST-016,Pune,Shopping,Credit card,2564.63,Success,Online,Retail
+TXN-0034,2026-09-18 10:00:00,CUST-053,Delhi,Groceries,Debit card,1683.02,Success,In-store,Retail
+TXN-0035,2026-09-18 19:33:00,CUST-001,Bengaluru,Groceries,Credit card,1223.65,Success,In-store,Premier
+TXN-0036,2026-09-18 20:49:00,CUST-018,Delhi,Dining,Debit card,698.23,Success,Online,Premier
+TXN-0037,2026-09-19 12:35:00,CUST-031,Mumbai,Shopping,Debit card,448.15,Success,In-store,Retail
+TXN-0038,2026-09-19 21:19:00,CUST-033,Delhi,Dining,Credit card,236.60,Success,Online,Premier
+TXN-0039,2026-09-20 21:07:00,CUST-014,Hyderabad,Shopping,UPI,1712.42,Pending,In-store,Premier
+TXN-0040,2026-09-21 18:58:00,CUST-003,Pune,Shopping,UPI,8433.72,Success,Online,Premier
+TXN-0041,2026-09-21 20:32:00,CUST-010,Pune,Utilities,UPI,680.92,Pending,Online,Retail
+TXN-0042,2026-09-21 22:10:00,CUST-040,Delhi,Dining,Debit card,604.32,Success,Online,Premier
+TXN-0043,2026-09-22 12:56:00,CUST-028,Hyderabad,Fuel,UPI,1237.59,Success,Online,Retail
+TXN-0044,2026-09-22 19:11:00,CUST-036,Delhi,Groceries,Net banking,2323.99,Success,Online,Premier
+TXN-0045,2026-09-22 20:40:00,CUST-028,Hyderabad,Groceries,Debit card,3986.11,Success,In-store,Premier
+TXN-0046,2026-09-22 21:15:00,CUST-005,Mumbai,Shopping,UPI,625.82,Success,Online,Premier
+TXN-0047,2026-09-23 08:00:00,CUST-054,Hyderabad,Shopping,Debit card,1102.60,Success,In-store,Retail
+TXN-0048,2026-09-23 11:37:00,CUST-029,Mumbai,Utilities,UPI,5013.29,Success,In-store,Retail
+TXN-0049,2026-09-23 13:09:00,CUST-040,Mumbai,Fuel,UPI,651.83,Success,In-store,Premier
+TXN-0050,2026-09-24 21:16:00,CUST-022,Delhi,Dining,UPI,1286.02,Success,Online,Retail
+TXN-0051,2026-09-25 14:27:00,CUST-034,Delhi,Shopping,UPI,3524.37,Failed,Online,Premier
+TXN-0052,2026-09-26 17:41:00,CUST-031,Bengaluru,Shopping,UPI,4897.61,Success,In-store,Retail
+TXN-0053,2026-09-26 18:10:00,CUST-045,Delhi,Shopping,Net banking,1540.82,Success,Online,Retail
+TXN-0054,2026-09-26 18:49:00,CUST-018,Bengaluru,Fuel,Credit card,3050.10,Failed,Online,Retail
+TXN-0055,2026-09-27 12:24:00,CUST-008,Bengaluru,Fuel,Debit card,3441.80,Success,Online,Retail
+TXN-0056,2026-09-28 15:26:00,CUST-037,Bengaluru,Travel,UPI,4596.96,Success,Online,Premier
+TXN-0057,2026-09-28 18:31:00,CUST-020,Hyderabad,Dining,Credit card,1076.60,Success,Online,Retail
+TXN-0058,2026-09-29 17:51:00,CUST-050,Delhi,Utilities,UPI,3215.29,Success,In-store,Retail
+TXN-0059,2026-09-29 20:02:00,CUST-008,Delhi,Utilities,Debit card,3902.65,Success,In-store,Retail
+TXN-0060,2026-09-30 07:46:00,CUST-004,Mumbai,Groceries,Debit card,506.36,Success,In-store,Premier
+TXN-0061,2026-09-30 16:45:00,CUST-010,Hyderabad,Groceries,Debit card,493.96,Success,In-store,Retail
+TXN-0062,2026-10-01 13:00:00,CUST-029,Hyderabad,Dining,UPI,863.13,Success,Online,Premier
+TXN-0063,2026-10-01 18:30:00,CUST-016,Pune,Groceries,UPI,1502.64,Success,Online,Premier
+TXN-0064,2026-10-02 09:13:00,CUST-023,Pune,Utilities,UPI,1876.79,Success,Online,Premier
+TXN-0065,2026-10-03 11:41:00,CUST-028,Mumbai,Groceries,Credit card,1937.41,Success,In-store,Retail
+TXN-0066,2026-10-03 11:50:00,CUST-039,Delhi,Fuel,Debit card,1717.40,Success,Online,Retail
+TXN-0067,2026-10-03 12:48:00,CUST-017,Bengaluru,Dining,Credit card,749.49,Success,Online,Premier
+TXN-0068,2026-10-03 13:06:00,CUST-003,Pune,Groceries,Debit card,3322.77,Success,Online,Retail
+TXN-0069,2026-10-03 18:57:00,CUST-052,Delhi,Groceries,Debit card,2188.35,Success,In-store,Retail
+TXN-0070,2026-10-03 19:39:00,CUST-010,Mumbai,Dining,Credit card,786.76,Success,Online,Retail
+TXN-0071,2026-10-03 22:37:00,CUST-017,Bengaluru,Dining,Debit card,581.02,Success,In-store,Retail
+TXN-0072,2026-10-04 13:13:00,CUST-033,Pune,Utilities,Net banking,3622.05,Success,Online,Retail
+TXN-0073,2026-10-04 17:22:00,CUST-034,Pune,Utilities,UPI,2000.50,Success,Online,Premier
+TXN-0074,2026-10-05 07:08:00,CUST-047,Delhi,Fuel,UPI,1697.30,Success,In-store,Premier
+TXN-0075,2026-10-05 18:36:00,CUST-008,Hyderabad,Shopping,UPI,3293.42,Success,Online,Premier
+TXN-0076,2026-10-05 20:34:00,CUST-006,Pune,Travel,UPI,2423.82,Success,Online,Retail
+TXN-0077,2026-10-06 14:02:00,CUST-017,Pune,Groceries,UPI,4230.00,Success,Online,Retail
+TXN-0078,2026-10-06 17:19:00,CUST-034,Mumbai,Dining,UPI,2057.10,Success,Online,Premier
+TXN-0079,2026-10-07 07:38:00,CUST-052,Bengaluru,Groceries,UPI,971.13,Success,Online,Premier
+TXN-0080,2026-10-07 23:56:00,CUST-009,Pune,Dining,Debit card,516.75,Success,In-store,Retail
+TXN-0081,2026-10-08 12:15:00,CUST-002,Hyderabad,Travel,Credit card,10354.74,Pending,In-store,Premier
+TXN-0082,2026-10-08 14:25:00,CUST-017,Bengaluru,Shopping,Debit card,2236.22,Failed,Online,Premier
+TXN-0083,2026-10-08 18:19:00,CUST-029,Mumbai,Groceries,Debit card,1991.98,Success,Online,Premier
+TXN-0084,2026-10-08 22:34:00,CUST-007,Mumbai,Dining,Debit card,1244.00,Success,Online,Retail
+TXN-0085,2026-10-09 18:04:00,CUST-047,Delhi,Dining,UPI,457.69,Success,In-store,Retail
+TXN-0086,2026-10-09 19:54:00,CUST-038,Pune,Dining,UPI,358.66,Failed,Online,Premier
+TXN-0087,2026-10-10 17:40:00,CUST-012,Bengaluru,Groceries,UPI,1015.51,Success,Online,Retail
+TXN-0088,2026-10-12 15:39:00,CUST-001,Hyderabad,Travel,UPI,5728.95,Success,In-store,Premier
+TXN-0089,2026-10-12 17:27:00,CUST-035,Pune,Shopping,UPI,4178.16,Success,In-store,Premier
+TXN-0090,2026-10-12 20:15:00,CUST-051,Pune,Dining,Credit card,152.74,Success,In-store,Retail
+TXN-0091,2026-10-12 21:35:00,CUST-042,Bengaluru,Utilities,Debit card,4346.60,Success,In-store,Premier
+TXN-0092,2026-10-13 11:54:00,CUST-028,Pune,Utilities,UPI,1414.49,Failed,Online,Retail
+TXN-0093,2026-10-13 13:39:00,CUST-011,Hyderabad,Groceries,UPI,1248.79,Failed,Online,Retail
+TXN-0094,2026-10-13 13:56:00,CUST-037,Pune,Dining,UPI,1306.78,Success,Online,Retail
+TXN-0095,2026-10-13 18:31:00,CUST-055,Bengaluru,Fuel,Debit card,1552.36,Success,In-store,Premier
+TXN-0096,2026-10-14 20:36:00,CUST-013,Mumbai,Fuel,UPI,1214.13,Failed,Online,Premier
+TXN-0097,2026-10-15 17:52:00,CUST-017,Delhi,Dining,Credit card,2538.77,Success,In-store,Retail
+TXN-0098,2026-10-16 07:37:00,CUST-008,Hyderabad,Travel,UPI,7810.88,Success,Online,Premier
+TXN-0099,2026-10-16 08:00:00,CUST-050,Pune,Travel,Credit card,5610.06,Success,In-store,Premier
+TXN-0100,2026-10-16 18:45:00,CUST-050,Hyderabad,Shopping,UPI,3962.24,Success,Online,Premier
+TXN-0101,2026-10-18 13:06:00,CUST-029,Bengaluru,Shopping,UPI,6013.86,Success,Online,Retail
+TXN-0102,2026-10-18 16:04:00,CUST-017,Pune,Fuel,UPI,1854.07,Success,Online,Premier
+TXN-0103,2026-10-19 16:25:00,CUST-052,Hyderabad,Groceries,UPI,607.58,Success,Online,Premier
+TXN-0104,2026-10-21 14:36:00,CUST-035,Pune,Groceries,UPI,304.47,Success,Online,Premier
+TXN-0105,2026-10-21 16:05:00,CUST-042,Delhi,Groceries,UPI,2688.60,Success,Online,Premier
+TXN-0106,2026-10-23 09:20:00,CUST-020,Pune,Shopping,UPI,5882.60,Success,Online,Retail
+TXN-0107,2026-10-26 22:52:00,CUST-052,Bengaluru,Dining,Debit card,370.89,Success,Online,Premier
+TXN-0108,2026-10-27 10:49:00,CUST-043,Bengaluru,Travel,Net banking,3219.00,Success,Online,Retail
+TXN-0109,2026-10-27 16:30:00,CUST-025,Pune,Utilities,UPI,1067.04,Success,Online,Premier
+TXN-0110,2026-10-27 21:54:00,CUST-027,Hyderabad,Shopping,Debit card,6003.02,Success,Online,Retail
+TXN-0111,2026-10-28 13:40:00,CUST-025,Mumbai,Groceries,Net banking,889.69,Success,Online,Premier
+TXN-0112,2026-10-28 15:15:00,CUST-034,Delhi,Travel,UPI,4707.07,Success,Online,Retail
+TXN-0113,2026-10-28 16:38:00,CUST-047,Hyderabad,Shopping,Net banking,6096.40,Success,Online,Premier
+TXN-0114,2026-10-28 20:20:00,CUST-024,Bengaluru,Fuel,UPI,1349.64,Success,Online,Retail
+TXN-0115,2026-10-29 16:29:00,CUST-053,Delhi,Fuel,UPI,1409.63,Success,Online,Premier
+TXN-0116,2026-10-29 17:06:00,CUST-012,Bengaluru,Shopping,UPI,9066.05,Success,Online,Premier
+TXN-0117,2026-10-29 23:07:00,CUST-049,Hyderabad,Fuel,UPI,1239.45,Success,Online,Retail
+TXN-0118,2026-10-30 21:05:00,CUST-014,Pune,Shopping,Debit card,1956.83,Success,Online,Retail
+TXN-0119,2026-10-31 14:12:00,CUST-052,Delhi,Shopping,UPI,6373.96,Pending,Online,Retail
+TXN-0120,2026-10-31 15:29:00,CUST-005,Pune,Shopping,Net banking,3818.08,Pending,Online,Retail
+TXN-0121,2026-10-31 20:57:00,CUST-047,Pune,Groceries,UPI,1365.62,Success,Online,Retail
+TXN-0122,2026-11-01 15:32:00,CUST-007,Bengaluru,Groceries,Net banking,2116.14,Success,Online,Retail
+TXN-0123,2026-11-01 21:11:00,CUST-038,Mumbai,Travel,Debit card,1637.49,Success,Online,Retail
+TXN-0124,2026-11-02 10:27:00,CUST-030,Pune,Groceries,Debit card,903.87,Success,In-store,Premier
+TXN-0125,2026-11-02 13:53:00,CUST-027,Hyderabad,Utilities,UPI,2566.64,Success,Online,Retail
+TXN-0126,2026-11-02 20:06:00,CUST-020,Pune,Dining,Debit card,236.48,Success,Online,Premier
+TXN-0127,2026-11-02 20:39:00,CUST-033,Mumbai,Dining,UPI,211.70,Success,Online,Premier
+TXN-0128,2026-11-02 21:56:00,CUST-024,Pune,Groceries,Credit card,1017.05,Failed,Online,Premier
+TXN-0129,2026-11-03 09:20:00,CUST-028,Bengaluru,Utilities,UPI,359.83,Success,In-store,Retail
+TXN-0130,2026-11-03 14:11:00,CUST-005,Bengaluru,Utilities,Debit card,1741.23,Failed,Online,Premier
+TXN-0131,2026-11-03 15:57:00,CUST-019,Pune,Groceries,UPI,242.81,Success,Online,Retail
+TXN-0132,2026-11-03 19:20:00,CUST-027,Delhi,Utilities,Debit card,3406.21,Success,Online,Premier
+TXN-0133,2026-11-04 11:12:00,CUST-033,Bengaluru,Groceries,Debit card,1844.39,Success,Online,Premier
+TXN-0134,2026-11-05 20:51:00,CUST-008,Delhi,Shopping,Credit card,1929.15,Success,In-store,Premier
+TXN-0135,2026-11-06 10:16:00,CUST-031,Hyderabad,Groceries,Net banking,3578.86,Success,Online,Premier
+TXN-0136,2026-11-06 13:44:00,CUST-040,Hyderabad,Utilities,Debit card,1877.85,Success,In-store,Retail
+TXN-0137,2026-11-06 21:20:00,CUST-013,Mumbai,Travel,Credit card,6406.37,Success,In-store,Premier
+TXN-0138,2026-11-06 23:35:00,CUST-009,Hyderabad,Shopping,Credit card,420.03,Failed,In-store,Premier
+TXN-0139,2026-11-07 11:25:00,CUST-002,Mumbai,Groceries,Net banking,991.35,Success,Online,Retail
+TXN-0140,2026-11-08 11:48:00,CUST-026,Mumbai,Groceries,UPI,2394.38,Success,Online,Retail
+TXN-0141,2026-11-08 19:04:00,CUST-032,Pune,Shopping,UPI,1434.26,Success,Online,Premier
+TXN-0142,2026-11-08 21:11:00,CUST-026,Pune,Shopping,UPI,4103.12,Success,Online,Premier
+TXN-0143,2026-11-08 21:42:00,CUST-023,Hyderabad,Travel,UPI,3276.02,Success,In-store,Premier
+TXN-0144,2026-11-09 13:43:00,CUST-018,Delhi,Shopping,Credit card,3074.96,Success,In-store,Premier
+TXN-0145,2026-11-09 19:57:00,CUST-003,Delhi,Dining,UPI,2721.21,Success,Online,Premier
+TXN-0146,2026-11-09 21:23:00,CUST-050,Pune,Dining,Credit card,2022.73,Success,In-store,Premier
+TXN-0147,2026-11-10 15:13:00,CUST-011,Hyderabad,Shopping,Debit card,1957.12,Success,In-store,Retail
+TXN-0148,2026-11-10 20:10:00,CUST-030,Delhi,Utilities,Debit card,5632.45,Success,In-store,Retail
+TXN-0149,2026-11-10 22:08:00,CUST-003,Bengaluru,Dining,Debit card,2133.51,Success,In-store,Retail
+TXN-0150,2026-11-11 10:50:00,CUST-044,Pune,Shopping,Debit card,1230.73,Success,Online,Retail
+TXN-0151,2026-11-11 14:40:00,CUST-045,Bengaluru,Shopping,UPI,2767.58,Success,Online,Retail
+TXN-0152,2026-11-11 19:09:00,CUST-040,Pune,Groceries,Credit card,881.99,Success,In-store,Premier
+TXN-0153,2026-11-11 19:13:00,CUST-018,Delhi,Shopping,Debit card,3114.38,Success,Online,Premier
+TXN-0154,2026-11-11 22:39:00,CUST-029,Delhi,Shopping,UPI,7389.06,Success,In-store,Retail
+TXN-0155,2026-11-12 09:59:00,CUST-036,Hyderabad,Fuel,Debit card,609.71,Success,Online,Premier
+TXN-0156,2026-11-12 20:05:00,CUST-041,Pune,Shopping,Debit card,3750.57,Success,Online,Retail
+TXN-0157,2026-11-12 20:53:00,CUST-006,Pune,Dining,Debit card,345.00,Success,Online,Premier
+TXN-0158,2026-11-12 20:53:00,CUST-021,Mumbai,Dining,Credit card,497.73,Success,In-store,Retail
+TXN-0159,2026-11-13 12:08:00,CUST-027,Delhi,Groceries,Debit card,1751.95,Pending,Online,Retail
+TXN-0160,2026-11-13 12:31:00,CUST-041,Bengaluru,Utilities,Debit card,2642.20,Failed,In-store,Retail
+TXN-0161,2026-11-13 14:51:00,CUST-054,Bengaluru,Utilities,Net banking,1331.15,Success,Online,Premier
+TXN-0162,2026-11-13 17:47:00,CUST-055,Delhi,Groceries,Debit card,3404.28,Success,Online,Premier
+TXN-0163,2026-11-14 15:04:00,CUST-028,Delhi,Shopping,Debit card,872.29,Success,In-store,Retail
+TXN-0164,2026-11-14 17:51:00,CUST-020,Mumbai,Travel,Debit card,9056.73,Success,Online,Retail
+TXN-0165,2026-11-14 19:45:00,CUST-004,Bengaluru,Groceries,Credit card,495.81,Success,In-store,Retail
+TXN-0166,2026-11-15 19:59:00,CUST-037,Pune,Dining,Credit card,641.26,Success,In-store,Premier
+TXN-0167,2026-11-15 20:05:00,CUST-049,Pune,Travel,Debit card,3656.49,Success,Online,Retail
+TXN-0168,2026-11-16 13:13:00,CUST-001,Mumbai,Dining,Debit card,1771.25,Success,Online,Premier
+TXN-0169,2026-11-16 21:17:00,CUST-014,Hyderabad,Shopping,UPI,7086.67,Success,Online,Retail
+TXN-0170,2026-11-17 19:30:00,CUST-045,Pune,Shopping,Net banking,2167.91,Success,Online,Premier
+TXN-0171,2026-11-17 21:13:00,CUST-026,Bengaluru,Shopping,Credit card,6090.30,Success,Online,Retail
+TXN-0172,2026-11-18 09:32:00,CUST-055,Pune,Dining,UPI,728.93,Success,Online,Premier
+TXN-0173,2026-11-18 17:36:00,CUST-050,Mumbai,Groceries,UPI,1435.64,Success,Online,Premier
+TXN-0174,2026-11-18 21:36:00,CUST-007,Bengaluru,Shopping,Credit card,7483.69,Success,In-store,Retail
+TXN-0175,2026-11-18 21:41:00,CUST-051,Pune,Groceries,UPI,1137.50,Success,Online,Premier
+TXN-0176,2026-11-19 12:22:00,CUST-034,Delhi,Shopping,Debit card,3152.16,Success,Online,Premier
+TXN-0177,2026-11-19 22:50:00,CUST-049,Pune,Shopping,UPI,522.47,Success,Online,Retail
+TXN-0178,2026-11-20 17:51:00,CUST-020,Mumbai,Fuel,UPI,1893.14,Success,Online,Premier
+TXN-0179,2026-11-20 21:09:00,CUST-025,Hyderabad,Shopping,Debit card,993.33,Success,In-store,Premier
+TXN-0180,2026-11-21 15:48:00,CUST-050,Hyderabad,Shopping,UPI,1186.52,Success,Online,Retail
+TXN-0181,2026-11-21 20:33:00,CUST-040,Hyderabad,Dining,Net banking,524.76,Success,Online,Retail
+TXN-0182,2026-11-21 22:08:00,CUST-021,Hyderabad,Fuel,Credit card,1569.86,Success,In-store,Retail
+TXN-0183,2026-11-22 15:11:00,CUST-036,Mumbai,Shopping,UPI,1528.67,Success,Online,Retail
+TXN-0184,2026-11-22 18:30:00,CUST-041,Pune,Shopping,UPI,4635.08,Success,Online,Premier
+TXN-0185,2026-11-23 12:02:00,CUST-012,Mumbai,Shopping,Credit card,3964.33,Success,Online,Retail
+TXN-0186,2026-11-23 17:35:00,CUST-006,Delhi,Shopping,Credit card,6250.34,Success,In-store,Retail
+TXN-0187,2026-11-24 18:57:00,CUST-023,Delhi,Fuel,UPI,1277.70,Failed,Online,Premier
+TXN-0188,2026-11-24 20:23:00,CUST-054,Pune,Utilities,Credit card,2004.48,Success,In-store,Premier
+TXN-0189,2026-11-25 19:18:00,CUST-012,Delhi,Utilities,UPI,4047.45,Success,Online,Premier
+TXN-0190,2026-11-25 20:48:00,CUST-007,Bengaluru,Shopping,Debit card,7225.43,Success,In-store,Retail
+TXN-0191,2026-11-26 08:30:00,CUST-033,Delhi,Dining,Debit card,1226.53,Success,In-store,Premier
+TXN-0192,2026-11-26 11:49:00,CUST-019,Pune,Dining,Debit card,266.71,Success,Online,Premier
+TXN-0193,2026-11-27 08:58:00,CUST-012,Mumbai,Utilities,Debit card,658.85,Success,In-store,Premier
+TXN-0194,2026-11-28 13:12:00,CUST-010,Bengaluru,Groceries,Debit card,2684.78,Success,Online,Premier
+TXN-0195,2026-11-29 08:16:00,CUST-008,Mumbai,Groceries,Debit card,2419.63,Success,In-store,Retail
+TXN-0196,2026-11-29 14:03:00,CUST-005,Delhi,Dining,Net banking,319.53,Success,Online,Retail
+TXN-0197,2026-11-29 17:38:00,CUST-024,Delhi,Groceries,Net banking,1914.79,Failed,Online,Premier
+TXN-0198,2026-11-29 19:51:00,CUST-022,Bengaluru,Shopping,Debit card,3431.86,Success,In-store,Premier
+TXN-0199,2026-11-30 13:38:00,CUST-040,Delhi,Shopping,Credit card,2004.49,Success,Online,Premier
+TXN-0200,2026-11-30 22:50:00,CUST-041,Pune,Fuel,Debit card,505.44,Success,In-store,Premier

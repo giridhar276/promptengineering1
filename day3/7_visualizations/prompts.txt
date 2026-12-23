@@ -1,0 +1,71 @@
+BANKING PURCHASE TRANSACTIONS
+16 copy-and-paste visualization prompts
+
+Upload bank_purchase_transactions.csv and paste one prompt at a time.
+Each CSV row is one synthetic purchase attempt. The file contains 200 rows
+and 10 columns. Transaction times are in India Standard Time (IST).
+All monetary amounts are in Indian rupees (INR).
+
+01. PIE CHART | Share of successful purchases by payment channel
+
+Using bank_purchase_transactions.csv, generate a pie chart titled "Share of Successful Purchases by Payment Channel". Keep only rows where status = Success. Group by payment_channel and count distinct transaction_id values. Divide each channel's count by the total number of successful purchases to calculate its share. Draw one slice per channel, ordered clockwise from largest to smallest starting at the top. Use distinct colors and label slices with channel, count, and percentage. Place labels outside the pie with leader lines if needed. Show the sample size below the chart. Check that counts sum to 178 and unrounded shares sum to 100%.
+
+02. LINE CHART | Weekly successful purchase spend
+
+Using bank_purchase_transactions.csv, generate a line chart titled "Weekly Successful Purchase Spend". Filter to status = Success. Parse transaction_datetime_ist as IST, group by Monday-start calendar week, and sum amount_inr. Use the full CSV date range to build the weekly axis and fill weeks with no successes with zero. Put week start on the horizontal axis and "Successful spend (INR)" on the vertical axis. Draw one line with a marker for each week, annotate the peak, and flag partial weeks at the dataset boundaries. Verify that weekly sums reconcile to total successful spend.
+
+03. VERTICAL COLUMN CHART | Successful purchases by channel
+
+Using bank_purchase_transactions.csv, generate a vertical column chart titled "Successful Purchases by Payment Channel". Filter to status = Success, group by payment_channel, and count distinct transaction_id values. Include every channel from the full CSV, assigning zero to channels with no successes. Put channel on the horizontal axis and "Successful purchases (count)" on the vertical axis, starting at zero. Sort columns by descending count, breaking ties alphabetically, and label each count. Check that the columns total 178.
+
+04. HORIZONTAL BAR CHART | Median purchase value by category
+
+Using bank_purchase_transactions.csv, generate a horizontal bar chart titled "Median Purchase Value by Merchant Category". Keep rows where status = Success. Group by merchant_category and calculate the median amount_inr and count of transaction_id values for each category. Put categories on the vertical axis and "Median purchase value (INR)" on the horizontal axis, starting at zero. Sort with the highest median at the top. Label each bar with its median and sample size. Check that category sample sizes add up to 178.
+
+05. GROUPED COLUMN CHART | Online versus in-store attempts
+
+Using bank_purchase_transactions.csv, generate a grouped vertical column chart titled "Online and In-store Purchase Attempts by Payment Channel". Include all rows. Group by payment_channel and purchase_mode and count transaction_id values. Put channel on the horizontal axis and "Purchase attempts (count)" on the vertical axis, starting at zero. For each channel, place Online and In-store columns side by side in that order. Add a color legend and label every count. Fill absent combinations with zero. Verify that all columns sum to 200.
+
+06. STACKED AREA CHART | Weekly volume by purchase mode
+
+Using bank_purchase_transactions.csv, generate a stacked area chart titled "Weekly Purchase Attempts by Purchase Mode". Include all rows. Parse transaction_datetime_ist as IST and count transaction_id values by Monday-start week and purchase_mode. Build a continuous weekly series and fill missing week-and-mode combinations with zero. Put week start on the horizontal axis and "Purchase attempts (count)" on the vertical axis. Stack Online below In-store, show a matching legend, and mark any partial boundary weeks. Check that the top of the stack equals each week's total and that weekly totals sum to 200.
+
+07. 100% STACKED BAR CHART | Outcome mix by channel
+
+Using bank_purchase_transactions.csv, generate a 100% stacked horizontal bar chart titled "Transaction Outcomes by Payment Channel". Include all rows. Count transaction_id values by payment_channel and status, then divide each status count by the total attempts for that same channel. Put channel on the vertical axis and "Share of channel attempts (%)" on the horizontal axis from 0% to 100%. Stack Success, Failed, and Pending in that order and add a legend. Put the channel's sample size beside its name. Label large segments and include exact counts and percentages in a compact table. Check that each channel's unrounded shares total 100%.
+
+08. HEATMAP | Purchase attempts by weekday and time
+
+Using bank_purchase_transactions.csv, generate a heatmap titled "Purchase Attempts by Weekday and Time of Day". Include all rows. Derive weekday and four-hour IST block from transaction_datetime_ist. Set rows to Monday through Sunday and columns to blocks beginning 00:00, 04:00, 08:00, 12:00, 16:00, and 20:00. Count transaction_id values in each cell and fill missing combinations with zero. Print each count and add a sequential color scale labeled "Purchase attempts (count)". Verify that the 42 cells sum to 200.
+
+09. HISTOGRAM | Distribution of purchase amounts
+
+Using bank_purchase_transactions.csv, generate a histogram titled "Distribution of Successful Purchase Amounts". Filter to status = Success. Use amount_inr to create equal-width INR 1,000 bins beginning at zero and extending far enough to include the maximum. Make bins lower-inclusive and upper-exclusive, with the final bin including its upper boundary. Put "Purchase amount (INR)" on the horizontal axis and "Successful purchases (count)" on the vertical axis. Draw touching bars, keep empty bins visible, and mark the median with a labeled vertical line. Verify that the bin counts sum to 178.
+
+10. BOX PLOT | Purchase amount variability by category
+
+Using bank_purchase_transactions.csv, generate horizontal box plots titled "Successful Purchase Amounts by Merchant Category". Filter to status = Success and use the individual amount_inr values in each merchant_category. Put category on the vertical axis and "Purchase amount (INR)" on the horizontal axis. Sort categories by descending median, highest at the top. Show the first and third quartiles, median, whiskers reaching the furthest observations within 1.5 times the interquartile range, and individual outlier points. Label each category with its sample size. Verify that every successful purchase appears in exactly one group.
+
+11. SCATTER PLOT | City volume versus average purchase value
+
+Using bank_purchase_transactions.csv, generate a scatter plot titled "Purchase Volume and Average Value by City". Filter to status = Success. Group by city, count transaction_id values, and calculate the mean amount_inr. Draw one equal-sized point per city. Put "Successful purchases (count)" on the horizontal axis and "Average purchase amount (INR)" on the vertical axis. Label each city and avoid label overlap. Add and label a vertical reference line for mean count per plotted city and a horizontal reference line for the mean amount across all successful transactions. Verify that the city counts total 178.
+
+12. BUBBLE CHART | Purchase activity by city and customer segment
+
+Using bank_purchase_transactions.csv, generate a bubble chart titled "Purchase Activity by City and Customer Segment". Filter to status = Success. Group by city and customer_segment, count transaction_id values, and calculate median and total amount_inr. Put "Successful purchases (count)" on the horizontal axis and "Median purchase amount (INR)" on the vertical axis. Make bubble area proportional to total spend and color by customer_segment. Label each bubble with its city and include legends for color and size. Adjust labels to avoid overlap. Verify that the groups reconcile to both the successful purchase count and total successful spend.
+
+13. TREEMAP | Spend by merchant category and channel
+
+Using bank_purchase_transactions.csv, generate a treemap titled "Successful Spend by Merchant Category and Payment Channel". Filter to status = Success and sum amount_inr by merchant_category and payment_channel. Use merchant category as the parent and payment channel as the child. Make rectangle area proportional to spend and use one color family per parent. Label parents with category and total INR. Label children with channel and INR where space permits, and list the remaining tiles in a compact table. Verify that child amounts add to their parents and parent amounts add to total successful spend.
+
+14. WATERFALL CHART | Attempted value to successful value
+
+Using bank_purchase_transactions.csv, generate a waterfall chart titled "From Attempted Purchase Value to Successful Purchase Value". Sum amount_inr for all rows to get the starting value. Subtract the sum for status = Failed and then the sum for status = Pending. Finish with the sum for status = Success. Put these four stages on the horizontal axis and "Purchase value (INR)" on the vertical axis. Anchor the first and last columns at zero, float the two deduction columns, and connect consecutive balances. Label each amount, including signs for deductions. Reconcile the calculation to the nearest paisa.
+
+15. PARETO CHART | Merchant categories driving spend
+
+Using bank_purchase_transactions.csv, generate a Pareto chart titled "Merchant Categories Driving Successful Spend". Filter to status = Success, sum amount_inr by merchant_category, and sort descending by spend. Place the categories on the horizontal axis and plot their totals as columns on the left axis labeled "Successful spend (INR)". Overlay a line showing cumulative category spend divided by total successful spend on the right axis labeled "Cumulative share (%)", from 0% to 100%. Put an 80% reference line on the chart and annotate the first category at or above it. Verify that the last point is 100% before rounding.
+
+16. SANKEY DIAGRAM | Flow from purchase mode to channel to outcome
+
+Using bank_purchase_transactions.csv, generate a Sankey diagram titled "How Purchase Attempts Flow from Mode to Channel to Outcome". Include all rows and count distinct transaction_id values by purchase_mode, payment_channel, and status together. Create three left-to-right stages: purchase mode, channel within purchase mode, and outcome. Split the middle nodes by mode so viewers can follow online and in-store paths through the same channel. Make ribbon width proportional to transaction count and color ribbons by purchase mode. Label nodes with counts and provide link counts on hover or in a compact table. Verify that 200 attempts enter, that every middle node balances, and that 200 reach the outcomes.
